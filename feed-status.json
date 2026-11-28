@@ -96,5 +96,23 @@
     "receiver_online_install_of_this_release_verified": false,
     "experimental_recovery_and_seek_changes_included": false,
     "release_notes": "UPDATE-2026-11-28.md"
+  },
+  "timeshift_update_20261128": {
+    "versions": {
+      "enigma2": "8.0.1+git1+b4ac3bd0+b4ac3bd50a-r1.xcyber9",
+      "xc-hardware": "5.15.196-r2",
+      "xc-timeshift-fix": "1.0-r0",
+      "xc-gui-startup": "1.0-r5"
+    },
+    "github_payload_sha256_and_sizes_verified": true,
+    "offline_upgrade_solver_verified": true,
+    "preview_package_replacement_verified": true,
+    "manual_preview_migration_verified": true,
+    "kernel_image_and_dtb_unchanged": true,
+    "hardware_package_only_changed_file": "/lib/modules/5.15.196/extra/aml_hardware_dmx.ko",
+    "hardware_playback_retested_during_publication": false,
+    "receiver_installed_during_publication": false,
+    "notes": "UPDATE-TIMESHIFT-2026-11-28.md",
+    "full_receiver_restart_required": true
   }
 }

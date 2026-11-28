@@ -120575,16 +120575,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: xc-gui-startup
-Version: 1.0-r4
-Depends: ir-keytable, xc-audiod (>= 0.1-r15), xc-hardware, xc-image-name, xc-password-pam-fix, xc-power-handoff, xc-video-enhancement (>= 1.0-r12), xc-video-setup (>= 0.1-r3), xc-volume-bridge
+Version: 1.0-r5
+Depends: ir-keytable, xc-audiod (>= 0.1-r15), xc-hardware, xc-image-name, xc-password-pam-fix, xc-power-handoff, xc-timeshift-fix, xc-video-enhancement (>= 1.0-r12), xc-video-setup (>= 0.1-r3), xc-volume-bridge
 Recommends: update-rc.d
 Section: base
 Architecture: cortexa55
 Maintainer: openATV
-MD5Sum: 34ee9e62efdc72b26fe939ef96e13053
-SHA256sum: 5497967476b3fff8abcb78c47fcdd1568499faa74639a0a6cc423ec801313781
-Size: 2336
-Filename: xc-gui-startup_1.0-r4_cortexa55.ipk
+MD5Sum: 46f9ff347e65517d01fe5b3a1305cf10
+SHA256sum: ce4ea7272bc2a54a3cb597a80f9bac75a2a53f4c53f000fa76263a8d87f5aa05
+Size: 2344
+Filename: xc-gui-startup_1.0-r5_cortexa55.ipk
 Source: xc-gui-startup_1.0.bb
 Description: Minimal XC hardware and framebuffer startup for OpenATV GUI
 OE: xc-gui-startup

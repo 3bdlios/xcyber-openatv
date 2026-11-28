@@ -2308,7 +2308,7 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2
-Version: 8.0.1+git1+b4ac3bd0+b4ac3bd50a-r1.xcyber1
+Version: 8.0.1+git1+b4ac3bd0+b4ac3bd50a-r1.xcyber9
 Depends: alsa-conf, enigma2-fonts, enigma2-plugin-font-wqy-microhei, enigma2-plugin-skins-metrix-atv, ethtool, ffmpeg, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, gstreamer1.0 (>= 1.28.8), iw, libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libbluray (>= v1.4.0+git1+7121a000+7121a00c53), libc6 (>= 2.44+git0+34106fee69), libcrypt2 (>= 4.5.2), libcrypto4 (>= 4.1.0), libcurl4 (>= 8.23.0), libdreamdvd0 (>= 1.1+git1+975333a0+975333a755), libdvbsi++1 (>= 0.3.9+git1+f3c40ea0+f3c40ea6da), libfreetype6 (>= 2.15.0), libfribidi0 (>= 1.0.17), libgcc1 (>= 16.2.0), libgif7 (>= 6.1.3), libglib-2.0-0 (>= 2.90.0), libgomp1 (>= 16.2.0), libgstpbutils-1.0-0 (>= 1.28.8), libgstvideo-1.0-0 (>= 1.28.8), libharfbuzz0 (>= 14.6.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59), libpython3.14-1.0 (>= 3.14.9), libsigc-3.0-0 (>= 3.6.0), libssl4 (>= 4.1.0), libstdc++6 (>= 16.2.0), libswscale10 (>= 9.0.2), libtuxtxt0 (>= 2.0+git1+9319ad40+9319ad4058), libtuxtxt32bpp0 (>= 2.0+git1+9319ad40+9319ad4058), libudfread3 (>= 1.2.0+git1+139a2190+139a219452), libwebp (>= 1.6.0), libxml2 (>= 2.15.4), oe-alliance-branding, openatv-autorestore, python3-asyncio, python3-codecs, python3-core, python3-crypt, python3-email, python3-fcntl, python3-image, python3-mime, python3-mmap, python3-netclient, python3-netifaces, python3-netserver, python3-pickle, python3-pillow, python3-process, python3-pyopenssl, python3-pyusb, python3-shell, python3-six, python3-threading, python3-treq, python3-twisted-core, python3-twisted-web, python3-wifi, python3-xml, python3-zopeinterface, socketdaemon, wireless-tools, wpa-supplicant
 Provides: enigma2-plugin-systemplugins-networkbrowser, enigma2-plugin-systemplugins-networkwizard, enigma2-plugin-systemplugins-softwaremanager, enigma2-plugin-systemplugins-wirelesslan
 Replaces: enigma2-plugin-systemplugins-networkbrowser, enigma2-plugin-systemplugins-networkwizard, enigma2-plugin-systemplugins-softwaremanager, enigma2-plugin-systemplugins-wirelesslan
@@ -2317,10 +2317,10 @@ Recommends: glib-networking, glibc-gconv-utf-16, gstreamer1.0-plugin-subsink, gs
 Section: base
 Architecture: xconn
 Maintainer: OE-Alliance
-MD5Sum: a72bd45f18a6ea77ce795885b3260f21
-SHA256sum: 9a7e554bb475a22de368a0db549cca462e8ac4801cdc9650e0fd14e663c59a1a
-Size: 6618424
-Filename: enigma2_8.0.1+git1+b4ac3bd0+b4ac3bd50a-r1.xcyber1_xconn.ipk
+MD5Sum: 12e401f54269a3ba64021c17530aa2a3
+SHA256sum: df4662d4f19c5750b4e0e3370da081b5fbf39725414cacc40850931f692a6d0d
+Size: 6619656
+Filename: enigma2_8.0.1+git1+b4ac3bd0+b4ac3bd50a-r1.xcyber9_xconn.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions
 OE: enigma2
@@ -4969,19 +4969,38 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: xc-hardware
-Version: 5.15.196-r1
+Version: 5.15.196-r2
 Provides: kernel-base, kernel-image, kernel-module-aml-hardware-dmx, kernel-module-amlogic-dvb-demux, kernel-module-amvdec-h265, kernel-module-amvdec-mh264, kernel-module-amvdec-mmpeg12, kernel-module-cxd2878, kernel-module-decoder-common, kernel-module-firmware, kernel-module-gtcombo-dvb-wrapper, kernel-module-ir-nec-decoder, kernel-module-m88rs6000t, kernel-module-m88rs6060, kernel-module-media-clock, kernel-module-meson-ir, kernel-module-pts-server, kernel-module-stream-input, kernel-module-tun, kernel-modules
 Section: base
 Architecture: xconn
 Maintainer: openATV
-MD5Sum: c400714cff41e27f45b19b8c94042566
-SHA256sum: 8e4249a18f3fd43bcc8ddd7f985b0659a4a125bb0a4bd95c10a4a7344fdb3fc3
-Size: 3622580
-Filename: xc-hardware_5.15.196-r1_xconn.ipk
+MD5Sum: 9ea5054769c5490a49ccbceaeef41356
+SHA256sum: 2ce44c4adf500b565dd7c78ccfae6df58cc5efa76565603b0b1a3b792a0db445
+Size: 3637562
+Filename: xc-hardware_5.15.196-r2_xconn.ipk
 Source: xc-hardware_5.15.196.bb
 Description: Verified XC kernel modules and firmware for the shared 5.15.196 boot kernel
 OE: xc-hardware
 HomePage: https://www.opena.tv
 License: GPL-2.0-only
+Priority: optional
+
+Package: xc-timeshift-fix
+Version: 1.0-r0
+Depends: enigma2 (>= 8.0.1+git1+b4ac3bd0+b4ac3bd50a-r1.xcyber9), xc-hardware (>= 5.15.196-r2)
+Replaces: xc-timeshift-preview
+Conflicts: xc-timeshift-preview
+Section: base
+Architecture: xconn
+Maintainer: openATV
+MD5Sum: b20b6ec03053e50f9e62d9bb6bd8c0a2
+SHA256sum: f4130c331fa4504d96db6f955cc942995c095105fdea80729d437fa79c334069
+Size: 838
+Filename: xc-timeshift-fix_1.0-r0_xconn.ipk
+Source: xc-timeshift-fix_1.0.bb
+Description: XC timeshift driver and Enigma2 update coordination
+OE: xc-timeshift-fix
+HomePage: https://www.opena.tv
+License: MIT
 Priority: optional
 
