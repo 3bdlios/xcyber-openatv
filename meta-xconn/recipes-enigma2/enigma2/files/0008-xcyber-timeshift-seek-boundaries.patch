@@ -1,0 +1,10 @@
+--- a/lib/dvb/dvb.cpp
++++ b/lib/dvb/dvb.cpp
+@@ -2481,6 +2481,7 @@
+ 		eDebug("[eDVBChannel] reached SOF");
+ 		m_skipmode_m = 0;
+ 		sof = 1;
++		current_offset = 0; // Never pass a negative read position to filepush at SOF.
+ 	}
+ 
+ 	start = current_offset;

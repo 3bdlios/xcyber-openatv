@@ -1,0 +1,9 @@
+{
+  "architecture": "AArch64 ELF64 relocatable",
+  "vermagic": "5.15.196 SMP preempt mod_unload modversions aarch64",
+  "shared_symbol_crcs_matched": 156,
+  "new_imports": [
+    "strscpy"
+  ],
+  "hardware_tested_during_publication": false
+}

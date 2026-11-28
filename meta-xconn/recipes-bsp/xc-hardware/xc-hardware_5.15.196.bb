@@ -1,8 +1,8 @@
 SUMMARY = "Verified XC kernel modules and firmware for the shared 5.15.196 boot kernel"
-PR = "r1"
+PR = "r2"
 LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=e6a75371ba4d16749254a51215d13f97"
-SRC_URI = "file://hardware.tar.gz;unpack=0 file://COPYING"
+SRC_URI = "file://hardware.tar.gz;unpack=0 file://COPYING file://aml_hardware_dmx.ko;unpack=0"
 S = "${UNPACKDIR}"
 PROVIDES += "virtual/kernel"
 PACKAGE_ARCH = "${MACHINE_ARCH}"
@@ -40,4 +40,9 @@ addtask deploy after do_install before do_build
 # Keep hardware firmware, but avoid packaging a second copy of these files.
 do_install:append() {
  rm -f ${D}/lib/firmware/regulatory.db ${D}/lib/firmware/regulatory.db.p7s
+}
+
+# XC timeshift trick-play module; keep all other verified BSP modules unchanged.
+do_install:append() {
+ install -m 0644 ${UNPACKDIR}/aml_hardware_dmx.ko ${D}/lib/modules/5.15.196/extra/aml_hardware_dmx.ko
 }
